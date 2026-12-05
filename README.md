@@ -1,80 +1,34 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0015,50:2e0854,100:0d0015&height=230&section=header&text=Deniz%20Eren%20Arıcı&fontSize=48&fontColor=c9a8ff&fontAlignY=38&animation=fadeIn&desc=Backend%20Developer%20•%20ML%20%26%20Big%20Data%20Researcher&descAlignY=58&descSize=18&descColor=8e6bb5" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3A2F4F,50:05070a,100:0B9B7B&height=200&section=header&text=Deniz%20Eren%20Ar%C4%B1c%C4%B1&fontSize=46&fontColor=e8e8ef&fontAlignY=40&desc=Computer%20Engineer&descAlignY=60&descSize=16&descColor=7fe8cf" width="100%" alt="Deniz Eren Arıcı — Computer Engineer"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=UnifrakturMaguntia&size=30&duration=3500&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&lines=Ex+umbra+in+lucem;Labor+omnia+vincit;Per+aspera+ad+astra;Sic+Parvis+Magna" />
-
-</div>
-
-<p align="center">
-<i>"In the crypts of legacy code, one learns patience — and in the depths of the stack trace, one learns humility."</i>
-</p>
-
-<div align="center">
-
-━━━━━━━━━ ✦ ━━━━━━━━━
+[![Portfolio](https://img.shields.io/badge/portfolio-denizerenarici.github.io-0B9B7B?style=for-the-badge&labelColor=05070a)](https://denizerenarici.github.io)
+[![LinkedIn](https://img.shields.io/badge/linkedin-deniz--eren--arıcı-2F5DA8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=05070a)](https://www.linkedin.com/in/deniz-eren-ar%C4%B1c%C4%B1)
+[![Email](https://img.shields.io/badge/email-denizerenarici%40gmail.com-3A2F4F?style=for-the-badge&logo=gmail&logoColor=white&labelColor=05070a)](mailto:denizerenarici@gmail.com)
 
 </div>
 
-<h3 align="center">𝔗𝔥𝔢 𝔄𝔯𝔰𝔢𝔫𝔞𝔩</h3>
+---
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=go,java,py,react,nodejs,express,postgres,mongodb,docker,git,postman,vue&theme=dark" />
-</p>
+Computer Engineering graduate (Akdeniz University, 2026) based in Muğla. I like the layer most people never see: data ingestion, backend services and the glue that keeps them running. Currently looking for a junior **data / backend engineering** role.
 
-<div align="center">
+### Tools I work with
 
-━━━━━━━━━ ✦ ━━━━━━━━━
+<img src="https://skillicons.dev/icons?i=java,spring,go,py,fastapi,kafka,docker,postgres,neo4j,nodejs,mongodb,react,git&theme=dark" alt="Java, Spring, Go, Python, FastAPI, Kafka, Docker, PostgreSQL, Neo4j, Node.js, MongoDB, React, Git"/>
 
-</div>
+### What I've been up to
 
-<h3 align="center">ℭ𝔥𝔯𝔬𝔫𝔦𝔠𝔩𝔢𝔰 𝔬𝔣 ℭ𝔬𝔫𝔱𝔯𝔦𝔟𝔲𝔱𝔦𝔬𝔫</h3>
+- **Big Data internships at Odine** (2025, 2026): PostgreSQL ingestion with Kafka Connect and Debezium, Avro schema versioning, a dynamic configuration service in Java, and Prometheus-format metrics validation.
+- **Backend developer at Revlo AI** (2026): REST endpoints and refactoring in Go, plus a hotel and logistics platform on Node.js, Vue and MongoDB.
+- **e-Arzuhal** (2026): a multi-service legal-tech platform that drafts Turkish legal petitions. Spring Boot orchestrator, four Python/FastAPI services, an NLP classification pipeline and a Neo4j GraphRAG service.
+- **Lib++** (2025): a React Native library app with ISBN lookup and barcode scanning on top of the Google Books API.
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DenizErenArici&theme=react-dark&bg_color=0d0015&color=c9a8ff&line=7e22ce&point=e9d5ff&area=true&hide_border=true" width="100%" />
-</p>
+### Now
 
-<div align="center">
+Working through LeetCode in Java and looking for my first full-time role.
 
-━━━━━━━━━ ✦ ━━━━━━━━━
-
-</div>
-
-<h3 align="center">𝔉𝔦𝔤𝔲𝔯𝔢𝔰 𝔣𝔯𝔬𝔪 𝔱𝔥𝔢 𝔇𝔢𝔢𝔭</h3>
-
-<p align="center">
-  <img height="185em" src="https://github-readme-stats.vercel.app/api?username=DenizErenArici&show_icons=true&theme=radical&bg_color=0d0015&title_color=c9a8ff&icon_color=a78bfa&text_color=e9d5ff&hide_border=true&border_color=2e0854&include_all_commits=true&count_private=true" />
-  <img height="185em" src="https://github-readme-streak-stats.herokuapp.com/?user=DenizErenArici&theme=radical&background=0d0015&stroke=2e0854&ring=a78bfa&fire=7e22ce&currStreakLabel=e9d5ff&hide_border=true&border=2e0854" />
-</p>
+---
 
 <div align="center">
-
-━━━━━━━━━ ✦ ━━━━━━━━━
-
-</div>
-
-<h3 align="center">𝔒𝔫𝔤𝔬𝔦𝔫𝔤 𝔗𝔬𝔪𝔢𝔰</h3>
-
-<p align="center">
-<b>Core Architecture</b> — building with Java, Python, Go, and TypeScript<br/>
-<b>Research</b> — NLP & Computer Vision modules, focused on real-time data streaming<br/>
-<b>Grand Works</b> — scaling a hybrid ERP/CRM platform, and architecting <b>e-Arzuhal</b>, a microservices platform fusing NLP and GraphRAG to draft legal petitions
-</p>
-
-<div align="center">
-
-━━━━━━━━━ ✦ ━━━━━━━━━
-
-</div>
-
-<h3 align="center">𝔖𝔲𝔪𝔪𝔬𝔫 𝔪𝔢</h3>
-
-<p align="center">
-  <a href="mailto:denizerenarici@gmail.com"><img src="https://img.shields.io/badge/Email-0d0015?style=for-the-badge&logo=gmail&logoColor=c9a8ff" /></a>
-  <a href="https://www.linkedin.com/in/deniz-eren-arıcı"><img src="https://img.shields.io/badge/LinkedIn-0d0015?style=for-the-badge&logo=linkedin&logoColor=c9a8ff" /></a>
-</p>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0015,50:2e0854,100:0d0015&height=110&section=footer" width="100%"/>
-<i>Memento Mori</i>
+<sub>More on <a href="https://denizerenarici.github.io">denizerenarici.github.io</a></sub>
 </div>
