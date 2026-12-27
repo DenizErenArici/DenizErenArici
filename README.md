@@ -10,7 +10,7 @@
 
 ---
 
-Computer Engineering graduate (Akdeniz University, 2026) based in Muğla. I like the layer most people never see: data ingestion, backend services and the glue that keeps them running. Currently looking for a junior **data / backend engineering** role.
+Computer Engineering graduate (Akdeniz University, 2026) based in Muğla. I like the layer most people never see: data ingestion, backend services and the glue that keeps them running. Currently looking for a junior **Ai / backend engineering** role.
 
 ### Tools I work with
 
